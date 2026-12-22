@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "GG.MOW",
+    "Projects": [
+      {
+        "Path": "Server\\Server.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "UP_Sodi_123\\UP_Sodi_123.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

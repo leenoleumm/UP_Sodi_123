@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <LangVersion>latest</LangVersion>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <ProjectGuid>{7F2025AF-9AFF-4692-B1CD-2255FD7E52F8}</ProjectGuid>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Net.Http"/>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3"/>
+    <Content Include="Photos/**/*" CopyToOutputDirectory="PreserveNewest"/>
+  </ItemGroup>
+</Project>

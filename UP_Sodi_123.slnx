@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="UP_Sodi_123/UP_Sodi_123.csproj" />
+  <Project Path="Server/Server.csproj" />
+  <Folder Name="/SSMS/">
+    <File Path="UP_Sodi_123.sql" />
+    <File Path="README.md" />
+  </Folder>
+</Solution>
